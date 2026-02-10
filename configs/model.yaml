@@ -1,0 +1,8 @@
+
+lstm:
+  layers: 2
+  hidden_units: 128
+autoencoder:
+  latent_dim: 32
+xgboost:
+  max_depth: 6

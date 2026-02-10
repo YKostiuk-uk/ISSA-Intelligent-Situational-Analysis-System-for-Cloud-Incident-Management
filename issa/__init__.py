@@ -1,0 +1,1 @@
+# ISSA core package
